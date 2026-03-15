@@ -4,7 +4,7 @@ from database import criar_tabela,carregar
 criar_tabela()
 
 
-imagem = st.image("C:\\Users\\MarcoOliveira\\OneDrive - RAIAR ORGANICOS S.A\\Python\\Plataforma de Exercícios\\logo_mat.png",width=150)
+imagem = st.image("assets/logo_mat.png",width=150)
 
 st.set_page_config(page_title="MAT Academy")
 
