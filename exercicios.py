@@ -3,7 +3,7 @@ import streamlit as st
 
 def carregar_perguntas(fase):
 
-    with open("C:\\Users\\MarcoOliveira\\OneDrive - RAIAR ORGANICOS S.A\\Python\\Plataforma de Exercícios\\data\\perguntas.json","r",encoding="utf8") as f:
+    with open("data/perguntas.json","r",encoding="utf8") as f:
         dados = json.load(f)
 
     return dados[fase]
