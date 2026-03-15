@@ -1,0 +1,34 @@
+{
+ "fase_01":[
+  {
+   "pergunta":"Qual fórmula soma A1 até A10?",
+   "resposta":"=SOMA(A1:A10)"
+  },
+  {
+   "pergunta":"Qual fórmula calcula média de A1 até A10?",
+   "resposta":"=MÉDIA(A1:A10)"
+  }
+ ],
+
+ "fase_02":[
+  {
+   "pergunta":"Qual função faz condição lógica no Excel?",
+   "resposta":"=SE(A1>10;\"MAIOR\";\"MENOR\")"
+  },
+  {
+   "pergunta":"Qual função retorna erro tratado?",
+   "resposta":"=SEERRO(A1/B1;0)"
+  }
+ ],
+
+ "fase_03":[
+  {
+   "pergunta":"Qual função busca valor verticalmente?",
+   "resposta":"=PROCV(A1;A2:B10;2;FALSO)"
+  },
+  {
+   "pergunta":"Nova função que substitui PROCV?",
+   "resposta":"=PROCX(A1;A2:A10;B2:B10)"
+  }
+ ]
+}
